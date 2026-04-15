@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>수학 증명 학습 허브</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);min-height:100vh;color:#1e293b;padding:20px;line-height:1.6}
+.wrap{max-width:1100px;margin:0 auto}
+header{text-align:center;color:#fff;padding:40px 20px 30px}
+header h1{font-size:32px;margin-bottom:8px;font-weight:800}
+header p{font-size:15px;opacity:0.9}
+.stats{display:flex;justify-content:center;gap:30px;margin-top:20px;flex-wrap:wrap}
+.stat{background:rgba(255,255,255,0.15);backdrop-filter:blur(10px);padding:10px 18px;border-radius:12px;color:#fff;font-size:14px}
+.stat b{font-size:20px;display:block;margin-bottom:2px}
+.section{margin-bottom:40px}
+.section-title{color:#fff;font-size:14px;font-weight:700;letter-spacing:1px;opacity:0.85;margin-bottom:12px;padding-left:8px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:#fff;border-radius:16px;padding:20px;text-decoration:none;color:inherit;box-shadow:0 8px 20px rgba(0,0,0,0.08);transition:transform .2s,box-shadow .2s;display:block;border:2px solid transparent}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,0.15);border-color:#667eea}
+.card .badge{display:inline-block;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;margin-bottom:10px}
+.badge-m1{background:#dbeafe;color:#1e40af}
+.badge-m2{background:#dcfce7;color:#166534}
+.badge-m3{background:#fee2e2;color:#991b1b}
+.badge-c1{background:#fef3c7;color:#92400e}
+.badge-c2{background:#f3e8ff;color:#7e22ce}
+.badge-ps{background:#ccfbf1;color:#115e59}
+.badge-alg{background:#ffe4e6;color:#be123c}
+.card h3{font-size:18px;font-weight:700;margin-bottom:4px}
+.card .sub{font-size:12px;color:#64748b;margin-bottom:12px}
+.card .desc{font-size:13px;color:#475569;margin-bottom:14px;min-height:38px}
+.card .meta{display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid #e2e8f0}
+.count{font-size:24px;font-weight:800;color:#667eea}
+.count small{font-size:11px;color:#94a3b8;font-weight:500;margin-left:2px}
+.arrow{color:#667eea;font-weight:700;font-size:18px}
+footer{text-align:center;color:#fff;opacity:0.8;font-size:12px;padding:20px 0 10px}
+footer a{color:#fff}
+.flow{background:rgba(255,255,255,0.1);backdrop-filter:blur(10px);border-radius:16px;padding:20px;margin-bottom:30px;color:#fff}
+.flow h2{font-size:16px;margin-bottom:14px;text-align:center}
+.phases{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.phase{background:rgba(255,255,255,0.15);padding:10px 16px;border-radius:10px;font-size:13px;flex:1;min-width:160px;text-align:center}
+.phase b{display:block;font-size:15px;margin-bottom:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>📐 수학 증명 학습 허브</h1>
+  <p>중·고등 전 과정 증명을 3-Phase 로 체계적으로 연습하세요</p>
+  <div class="stats">
+    <div class="stat"><b>7</b>과목</div>
+    <div class="stat"><b>196</b>증명</div>
+    <div class="stat"><b>3</b>단계 학습</div>
+  </div>
+</header>
+
+<div class="flow">
+  <h2>🎮 공통 학습 플로우</h2>
+  <div class="phases">
+    <div class="phase"><b>🔵 Phase 1</b>순서 맞추기</div>
+    <div class="phase"><b>🟢 Phase 2</b>빈칸 채우기</div>
+    <div class="phase"><b>🔴 Phase 3</b>백지 증명</div>
+  </div>
+</div>
+
+<div class="section">
+<div class="section-title">중학교</div>
+<div class="grid">
+  <a class="card" href="https://sigongjoa.github.io/proof-m1-demo/">
+    <span class="badge badge-m1">중1</span>
+    <h3>중1 수학 증명</h3>
+    <div class="sub">평면도형 · 수와 연산 · 문자와 식 · 방정식 · 그래프</div>
+    <div class="desc">삼각형 내각합, 소인수분해 유일성, 지수법칙 등 중1 핵심 증명</div>
+    <div class="meta"><div class="count">18<small>개</small></div><span class="arrow">→</span></div>
+  </a>
+  <a class="card" href="https://sigongjoa.github.io/proof-m2-demo/">
+    <span class="badge badge-m2">중2</span>
+    <h3>중2 수학 증명</h3>
+    <div class="sub">수와식 · 부등식 · 일차함수 · 삼각형·사각형 · 닮음 · 확률</div>
+    <div class="desc">곱셈공식, 이등변·합동·닮음, 탈레스·중점연결, 배반사건</div>
+    <div class="meta"><div class="count">30<small>개</small></div><span class="arrow">→</span></div>
+  </a>
+  <a class="card" href="https://sigongjoa.github.io/proof-m3-demo/">
+    <span class="badge badge-m3">중3</span>
+    <h3>중3 수학 증명</h3>
+    <div class="sub">제곱근·실수 · 다항식 · 이차방정식 · 이차함수 · 피타고라스 · 삼각비 · 원 · 통계</div>
+    <div class="desc">√2 무리수, 근의 공식, 피타고라스, 원주각, 분산 공식</div>
+    <div class="meta"><div class="count">32<small>개</small></div><span class="arrow">→</span></div>
+  </a>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">고등 공통</div>
+<div class="grid">
+  <a class="card" href="https://sigongjoa.github.io/proof-c1-demo/">
+    <span class="badge badge-c1">공통1</span>
+    <h3>공통수학1</h3>
+    <div class="sub">다항식 · 항등식 · 복소수 · 이차방정식·함수 · 고차 · 부등식 · 순열조합 · 도형의 방정식</div>
+    <div class="desc">나머지·인수정리, 켤레근, 코시-슈바르츠, 파스칼 항등식</div>
+    <div class="meta"><div class="count">34<small>개</small></div><span class="arrow">→</span></div>
+  </a>
+  <a class="card" href="https://sigongjoa.github.io/proof-c2-demo/">
+    <span class="badge badge-c2">공통2</span>
+    <h3>공통수학2</h3>
+    <div class="sub">집합 · 명제 · 함수 · 유리·무리함수 · 수열 · ∑ · 귀납법</div>
+    <div class="desc">드모르간, 대우 동치, 합성함수 결합법칙, 수학적 귀납법</div>
+    <div class="meta"><div class="count">26<small>개</small></div><span class="arrow">→</span></div>
+  </a>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">고등 선택</div>
+<div class="grid">
+  <a class="card" href="https://sigongjoa.github.io/proof-alg-demo/">
+    <span class="badge badge-alg">대수</span>
+    <h3>대수</h3>
+    <div class="sub">지수·로그 · 삼각함수 · 사인·코사인 법칙 · 수열의 극한 · 급수</div>
+    <div class="desc">로그 밑 변환, 사인법칙, 등비급수, 극한의 유일성</div>
+    <div class="meta"><div class="count">26<small>개</small></div><span class="arrow">→</span></div>
+  </a>
+  <a class="card" href="https://sigongjoa.github.io/proof-ps-demo/">
+    <span class="badge badge-ps">확통</span>
+    <h3>확률과 통계</h3>
+    <div class="sub">경우의 수 · 순열 · 이항정리 · 확률 · 조건부·베이즈 · 확률변수 · 이항·정규분포 · 추정</div>
+    <div class="desc">이항정리, 베이즈 정리, 이항분포 평균·분산, 신뢰구간</div>
+    <div class="meta"><div class="count">30<small>개</small></div><span class="arrow">→</span></div>
+  </a>
+</div>
+</div>
+
+<footer>
+  <p>
+    <a href="https://github.com/sigongjoa/proof-m1-demo">중1</a> ·
+    <a href="https://github.com/sigongjoa/proof-m2-demo">중2</a> ·
+    <a href="https://github.com/sigongjoa/proof-m3-demo">중3</a> ·
+    <a href="https://github.com/sigongjoa/proof-c1-demo">공통1</a> ·
+    <a href="https://github.com/sigongjoa/proof-c2-demo">공통2</a> ·
+    <a href="https://github.com/sigongjoa/proof-alg-demo">대수</a> ·
+    <a href="https://github.com/sigongjoa/proof-ps-demo">확통</a>
+  </p>
+  <p style="margin-top:8px">각 과목은 독립된 GitHub Pages 레포로 배포되어 있습니다</p>
+</footer>
+
+</div>
+</body>
+</html>
